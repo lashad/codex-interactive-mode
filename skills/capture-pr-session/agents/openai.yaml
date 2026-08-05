@@ -1,0 +1,4 @@
+interface:
+  display_name: "Capture PR Session"
+  short_description: "Track and summarize Codex work for a pull request"
+  default_prompt: "Start or finish PR-session tracking for this ticket."

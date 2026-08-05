@@ -1,0 +1,4 @@
+interface:
+  display_name: "Careful Change Workflow"
+  short_description: "Plan and confirm before modifying a repository"
+  default_prompt: "Use a careful plan-and-approval workflow for this change."

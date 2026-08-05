@@ -1,0 +1,24 @@
+{
+  "name": "codex-interactive-mode",
+  "version": "0.1.0",
+  "description": "Careful planning, scoped project context, and PR-session summaries for Codex.",
+  "author": {
+    "name": "Irakli Nadareishvili"
+  },
+  "license": "MIT",
+  "keywords": ["codex", "agents", "context", "planning", "productivity"],
+  "skills": "./skills/",
+  "interface": {
+    "displayName": "Codex Interactive Mode",
+    "shortDescription": "Plan carefully and preserve project context",
+    "longDescription": "Adds approval-first coding, scoped AGENTS.md documentation, project initialization, and PR-session summaries.",
+    "developerName": "Irakli Nadareishvili",
+    "category": "Productivity",
+    "capabilities": ["Instructions", "Skills"],
+    "defaultPrompt": [
+      "Initialize this repository for careful Codex work.",
+      "Document this project's context for future tasks.",
+      "Start PR-session tracking for this ticket."
+    ]
+  }
+}

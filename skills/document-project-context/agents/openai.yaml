@@ -1,0 +1,4 @@
+interface:
+  display_name: "Document Project Context"
+  short_description: "Create scoped AGENTS.md guidance and skills"
+  default_prompt: "Analyze this repository and document its context for Codex."

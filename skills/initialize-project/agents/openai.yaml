@@ -1,0 +1,4 @@
+interface:
+  display_name: "Initialize Project"
+  short_description: "Set up Codex guidance for a repository"
+  default_prompt: "Initialize this repository for careful Codex work."
