@@ -24,7 +24,7 @@ skills/
 
 ## Installation
 
-You have three installation options. For this plugin, skill-based installation is simplest because it currently contains skills and no MCP servers or app connectors.
+You have two installation options. For this plugin, skill-based installation is simplest because it currently contains skills and no MCP servers or app connectors.
 
 #### 1. Project-wide — recommended for teams
 
