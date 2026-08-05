@@ -2,6 +2,8 @@
 
 A Codex-native migration of [claude-code-interactive-mode](https://github.com/inadarei/claude-code-interactive-mode).
 
+The migration deliberately does not copy Claude Code's broad permission configuration. Codex sandboxing and approvals remain under user or project policy. It also replaces private transcript parsing with a reviewable task summary because Codex task history is already persisted by the product.
+
 The plugin provides four workflows:
 
 - Approval-first repository changes
@@ -89,8 +91,6 @@ Document this project's context.
 Start PR-session tracking for TICKET-123.
 Finish PR-session tracking for TICKET-123.
 ```
-
-The migration deliberately does not copy Claude Code's broad permission configuration. Codex sandboxing and approvals remain under user or project policy. It also replaces private transcript parsing with a reviewable task summary because Codex task history is already persisted by the product.
 
 The original post-edit context hook is expressed in the careful-change skill: after edits, Codex checks whether the nearest `AGENTS.md` became stale. This keeps the portable plugin valid without installing machine-level hooks.
 
